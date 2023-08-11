@@ -8,6 +8,6 @@
     - [Sprint 4](https://github.com/sgalle16/I-Rent-You/wiki/Sprint-4)
   - [Team](https://github.com/sgalle16/I-Rent-You/wiki/Team)
   - [About](https://github.com/sgalle16/I-Rent-You/wiki/About)
-En esta estructura, los enlaces principales están visibles (Home, Sprints, Team, About). Al hacer clic en "Sprints", se desplegará una lista con los enlaces a los sprints individuales. Esto permite que el sidebar sea más conciso y los sprints estén agrupados de manera ordenada.
+
 
 
