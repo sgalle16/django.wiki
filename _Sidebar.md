@@ -1,7 +1,7 @@
 - Project IRentYou
   - [Home](https://github.com/sgalle16/I-Rent-You/wiki/Home)
   - [Sprint 0](https://github.com/sgalle16/I-Rent-You/wiki/%230-Initial-Project-Identification-and-Product-vision)
-    # Initial Project Identification and Product Vision
+    * Initial Project Identification and Product Vision
   - [Sprint 1](https://github.com/sgalle16/I-Rent-You/wiki/%231-Project-Definition-and-Software-Requirements-Specification)
     Project Definition and Software Requirements Specification
   - [Sprint 2](https://github.com/sgalle16/I-Rent-You/wiki/Sprint-2)
